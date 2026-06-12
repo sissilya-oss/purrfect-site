@@ -1,0 +1,285 @@
+.admin-page,
+.admin-login {
+  min-height: 100vh;
+  background: var(--white);
+}
+
+.admin-login {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.admin-login-panel {
+  display: grid;
+  width: min(420px, 100%);
+  gap: 24px;
+}
+
+.admin-login-panel .kicker {
+  text-align: center;
+}
+
+.admin-wordmark {
+  display: inline-flex;
+  width: fit-content;
+}
+
+.admin-login-panel .admin-wordmark {
+  margin: 0 auto;
+  font-size: 28px;
+}
+
+.admin-message {
+  min-height: 22px;
+  color: var(--ink-70);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.admin-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  min-height: 74px;
+  padding: 18px clamp(18px, 4vw, 64px);
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom: 1px solid var(--ink-08);
+  backdrop-filter: blur(18px);
+}
+
+.admin-header-actions {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.admin-header-actions a,
+.admin-header-actions button {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+}
+
+.admin-shell {
+  width: min(1500px, 100%);
+  margin: 0 auto;
+  padding: clamp(32px, 5vw, 72px) clamp(18px, 4vw, 64px) 72px;
+}
+
+.admin-intro {
+  display: grid;
+  gap: 16px;
+  margin-bottom: clamp(26px, 4vw, 48px);
+}
+
+.admin-intro h1 {
+  margin: 0;
+  font-size: clamp(52px, 9vw, 122px);
+  font-weight: 300;
+  line-height: 0.9;
+}
+
+.admin-columns {
+  display: grid;
+  grid-template-columns: minmax(320px, 1fr) minmax(320px, 1fr);
+  gap: clamp(18px, 3vw, 36px);
+  align-items: start;
+}
+
+.admin-section {
+  display: grid;
+  gap: 20px;
+  padding: clamp(18px, 2vw, 26px);
+  border: 1px solid var(--black);
+  background: var(--white);
+}
+
+.admin-section + .admin-section {
+  margin-top: 24px;
+}
+
+.wide-section {
+  margin-top: 28px;
+}
+
+.admin-section-head {
+  display: grid;
+  gap: 10px;
+}
+
+.admin-section h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 300;
+  line-height: 1.1;
+}
+
+.admin-form {
+  display: grid;
+  gap: 17px;
+}
+
+.admin-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.admin-grid.two {
+  grid-template-columns: 1fr 1fr;
+}
+
+.small-textarea {
+  min-height: 96px;
+}
+
+.file-input {
+  padding: 13px 0;
+  border-bottom: 1px solid var(--black);
+}
+
+.admin-preview {
+  display: grid;
+  aspect-ratio: 4 / 3;
+  place-items: center;
+  border: 1px solid var(--black);
+  background: var(--white);
+}
+
+.admin-preview img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.check-line {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  width: fit-content;
+  color: var(--ink-70);
+  font-size: 13px;
+}
+
+.admin-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.fit-btn {
+  width: fit-content;
+}
+
+.brand-admin-list {
+  display: grid;
+  gap: 16px;
+}
+
+.brand-admin-card {
+  display: grid;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid var(--line);
+}
+
+.brand-admin-card .secondary-btn {
+  width: fit-content;
+}
+
+.admin-list {
+  display: grid;
+  gap: 1px;
+  background: var(--black);
+  border: 1px solid var(--black);
+}
+
+.admin-list-card {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr) minmax(280px, auto);
+  gap: 18px;
+  align-items: center;
+  padding: 14px;
+  background: var(--white);
+}
+
+.admin-list-card img {
+  display: block;
+  width: 112px;
+  height: 112px;
+  object-fit: contain;
+  border: 1px solid var(--line);
+}
+
+.admin-list-card strong,
+.admin-list-card span {
+  display: block;
+}
+
+.admin-list-card strong {
+  margin-bottom: 8px;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.admin-list-card span {
+  color: var(--ink-70);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.row-actions button {
+  min-height: 34px;
+  padding: 0 11px;
+  border: 1px solid var(--black);
+  font-size: 12px;
+}
+
+.row-actions button:hover {
+  background: var(--black);
+  color: var(--white);
+}
+
+@media (max-width: 980px) {
+  .admin-columns,
+  .admin-grid.two,
+  .admin-list-card {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-list-card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+
+  .row-actions {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 680px) {
+  .admin-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .fit-btn,
+  .brand-admin-card .secondary-btn {
+    width: 100%;
+  }
+}

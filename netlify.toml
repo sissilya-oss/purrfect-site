@@ -1,0 +1,39 @@
+[build]
+  command = "npm run build"
+  publish = "."
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/api/site"
+  to = "/.netlify/functions/api-site"
+  status = 200
+
+[[redirects]]
+  from = "/api/admin/site"
+  to = "/.netlify/functions/api-admin-site"
+  status = 200
+
+[[redirects]]
+  from = "/api/admin/login"
+  to = "/.netlify/functions/api-admin-login"
+  status = 200
+
+[[redirects]]
+  from = "/api/admin/logout"
+  to = "/.netlify/functions/api-admin-logout"
+  status = 200
+
+[[redirects]]
+  from = "/api/admin/upload"
+  to = "/.netlify/functions/api-admin-upload"
+  status = 200
+
+[[redirects]]
+  from = "/api/image"
+  to = "/.netlify/functions/api-image"
+  status = 200
+
+[[redirects]]
+  from = "/data/*"
+  to = "/index.html"
+  status = 404
